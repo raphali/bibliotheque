@@ -1,0 +1,103 @@
+.card {
+    background: white;
+    border: 2px solid #000000;
+    position: relative;
+    transition: transform 0.15s, box-shadow 0.15s;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 3px 3px 0 grey;
+}
+
+.card-accent {
+    height: 5px;
+    width: 100%;
+}
+
+.card-body {
+    padding: 20px 20px 16px;
+}
+
+.card-genre {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 2px;
+    margin-bottom: 12px;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+.card-desc {
+    font-size: 0.84rem;
+    color: #555555;
+    line-height: 1.55;
+    font-weight: 300;
+    margin-bottom: 18px;
+
+}
+
+.card-footer {
+    
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-top: 1px solid #e8e8e8;
+    background: #FAFAF8;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 12px;
+    border: 1.5px solid grey;
+    background: #ffffff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: #444444;
+}
+
+.action-btn:hover {
+    border-color: #000000;
+    color: #000000;
+}
+
+.action-btn.liked {
+    border-color: #EF4444;
+    color: #EF4444;
+    background: #FEF2F2;
+}
+
+.action-btn.faved {
+    border-color: #F59E0B;
+    color: #B45309;
+    background: #FFFBEB;
+}
+
+.like-count {
+    font-size: 0.75rem;
+    color: #888888;
+    font-weight: 500;
+}
